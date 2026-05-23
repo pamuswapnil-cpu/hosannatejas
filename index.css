@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Bento Grid Theme Palette: Hosanna Tejas Earth & Ruby */
+  --color-agri-dark: #123620;
+  --color-agri-deep: #1a4d2e;
+  --color-agri-green: #1a4d2e;
+  --color-agri-leaf: #4f6f52;
+  --color-agri-light: #fdfdfb;
+  --color-pom-dark: #7f1d1d;
+  --color-pom-ruby: #991b1b;
+  --color-pom-red: #b91c1c;
+  --color-pom-bright: #b91c1c;
+  --color-earth-glow: #d97706;
+
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1a4d2e;
+}
+::-webkit-scrollbar-thumb {
+  background: #4f6f52;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffa4a4;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-dark {
+  background: rgba(26, 77, 46, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(26, 77, 46, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(79, 111, 82, 0.2);
+}
+
+.pomegranate-glow {
+  box-shadow: 0 4px 24px rgba(185, 28, 28, 0.06);
+}
+
+.pomegranate-glow-hover:hover {
+  box-shadow: 0 10px 40px rgba(185, 28, 28, 0.15);
+}
+
+/* Custom Hide Scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Bento Grid Theme Card styles */
+.bento-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid rgba(26, 77, 46, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.015);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(26, 77, 46, 0.04);
+  border-color: rgba(185, 28, 28, 0.15);
+}
+
+.accent-gradient {
+  background: linear-gradient(135deg, #1a4d2e 0%, #4f6f52 100%);
+}
+
+.bg-pom-gradient {
+  background: linear-gradient(to bottom right, rgba(185, 28, 28, 0.03), rgba(26, 77, 46, 0.03));
+}
+
+
