@@ -1,0 +1,6 @@
+{
+  "name": "Hosanna Tejas Agri Traders",
+  "description": "Premium agricultural portal and consultancy for modern pomegranate cultivation, expert disease management, high-yield drip irrigation, and agribusiness services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
